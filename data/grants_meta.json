@@ -1,9 +1,11 @@
 {
- "updated_at": "2026-11-16 11:07 UTC",
+ "updated_at": "2026-11-23 11:05 UTC",
  "total_awards": 586,
- "total_funding": 125835987,
- "new_since_last": [],
- "new_count": 0,
+ "total_funding": 125787076,
+ "new_since_last": [
+  "K08CA263304"
+ ],
+ "new_count": 1,
  "by_subarea": {
   "Solid tumor": 185,
   "Other / Multi-cancer": 146,
@@ -15,9 +17,9 @@
   "Myeloma / Plasma cell": 5
  },
  "by_mechanism": {
-  "K08": 276,
+  "K08": 277,
   "K99": 134,
-  "K01": 56,
+  "K01": 55,
   "K22": 47,
   "K23": 33,
   "K12": 28,
@@ -30,7 +32,7 @@
  },
  "by_state": {
   "MA": 88,
-  "NY": 77,
+  "NY": 78,
   "CA": 61,
   "TX": 35,
   "NC": 28,
@@ -52,10 +54,10 @@
   "IN": 8,
   "MN": 8,
   "UT": 7,
-  "DC": 4,
   "GA": 4,
   "NH": 4,
   "KS": 4,
+  "DC": 3,
   "SC": 3,
   "OR": 2,
   "AZ": 2,
