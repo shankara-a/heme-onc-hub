@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-11-23 11:05 UTC",
- "total_awards": 586,
- "total_funding": 125787076,
+ "updated_at": "2026-11-30 11:07 UTC",
+ "total_awards": 587,
+ "total_funding": 125845310,
  "new_since_last": [
-  "K08CA263304"
+  "K99CA283259"
  ],
  "new_count": 1,
  "by_subarea": {
   "Solid tumor": 185,
-  "Other / Multi-cancer": 146,
+  "Other / Multi-cancer": 147,
   "Immuno-oncology": 74,
   "Benign hematology": 69,
   "Leukemia / MDS / MPN": 58,
@@ -18,7 +18,7 @@
  },
  "by_mechanism": {
   "K08": 277,
-  "K99": 134,
+  "K99": 135,
   "K01": 55,
   "K22": 47,
   "K23": 33,
@@ -27,12 +27,12 @@
   "K38": 4
  },
  "by_research_type": {
-  "Laboratory / Translational": 418,
+  "Laboratory / Translational": 419,
   "Patient-oriented / Clinical": 168
  },
  "by_state": {
   "MA": 88,
-  "NY": 78,
+  "NY": 79,
   "CA": 61,
   "TX": 35,
   "NC": 28,
@@ -72,7 +72,7 @@
  },
  "by_fiscal_year": {
   "2024": 5,
-  "2025": 40,
+  "2025": 41,
   "2026": 541
  },
  "by_start_year": {
@@ -91,7 +91,7 @@
   "2021": 27,
   "2022": 67,
   "2023": 82,
-  "2024": 100,
+  "2024": 101,
   "2025": 126,
   "2026": 166
  },

@@ -8323,7 +8323,7 @@
  },
  {
   "core_project_num": "K23HL174588",
-  "appl_id": 11411454,
+  "appl_id": 11630830,
   "title": "Formative Implementation Research on Translating Evidence to Hospital Care for People Living With Sickle Cell Disease (FIRES)",
   "pi": "Jenkins, Ashley ",
   "org": "UNIVERSITY OF ROCHESTER",
@@ -8333,12 +8333,12 @@
   "mechanism": "K23",
   "subarea": "Benign hematology",
   "research_type": "Patient-oriented / Clinical",
-  "amount": 189410,
+  "amount": 75600,
   "fiscal_year": 2026,
   "start_year": 2024,
   "ic": "NHLBI",
   "po": "Makeda J Williams",
-  "url": "https://reporter.nih.gov/project-details/11411454"
+  "url": "https://reporter.nih.gov/project-details/11630830"
  },
  {
   "core_project_num": "K99CA308581",
@@ -10353,6 +10353,25 @@
   "ic": "NCI",
   "po": "Yansong  Bian",
   "url": "https://reporter.nih.gov/project-details/11032743"
+ },
+ {
+  "core_project_num": "K99CA283259",
+  "appl_id": 11055379,
+  "title": "Programmable biohybrid system for cancer therapy",
+  "pi": "Hahn, Jaeseung ",
+  "org": "COLUMBIA UNIVERSITY HEALTH SCIENCES",
+  "city": "New York",
+  "state": "NY",
+  "country": "UNITED STATES",
+  "mechanism": "K99",
+  "subarea": "Other / Multi-cancer",
+  "research_type": "Laboratory / Translational",
+  "amount": 172044,
+  "fiscal_year": 2025,
+  "start_year": 2024,
+  "ic": "NCI",
+  "po": "Michael K Schmidt",
+  "url": "https://reporter.nih.gov/project-details/11055379"
  },
  {
   "core_project_num": "K08CA263304",
